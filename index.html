@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Practice</title>
+       <h1 style="text-align: center;">Student Registration System</h1>
+        <hr>
+         <h2>Student Registration Form</h2>
+         <link rel="stylesheet" href="style.css">
+</head>
+<body>
+       <form>
+          <fieldset>
+            <legend>Personal Information</legend><br><br>
+            <label for="name">Full Name</label><br>
+             <input type="text" id="name" required placeholder="Enter Your Name"><br><br>
+              <label for="age">Age</label><br>
+               <input type="number" id="age" required placeholder="Enter Your Age">
+          </fieldset><br>
+          <fieldset>
+            <legend>Academic Information</legend><br><br>
+             <label for="course">Courses</label><br>
+             <select id="course">
+              <option value="select course">Select Courses</option>
+               <option value="Math">Math</option>
+                <option value="Computer Science">Computer Science</option>
+                 <option value="Accounting">Accounting</option>
+             </select><br><br>
+                   <label for="email">E-mail</label><br>
+                    <input id="email" type="email" placeholder="example@gmail.com" required>
+          </fieldset><br><br>
+          <fieldset>
+            <legend>Auditional Information</legend><br><br>
+             <label for="comment">Comments</label><br>
+              <textarea id="comment" placeholder="Any Auditional Information"></textarea>
+          </fieldset>
+       </form> <br>
+        <button>Submit</button><br><br>
+         <hr><br>
+          <h3>Registered Students</h3><br>
+           <table>
+            <thead>
+             <tr>
+              <th>Name</th>
+               <th>Age</th>
+                <th>Course</th>
+                 <th>E-mail</th>
+                  <th>Action</th>
+             </tr> 
+            </thead>
+             <tbody>
+              <tr>
+                <td>Shahraj Khan</td>
+                 <td>23</td>
+                  <td>Ux-Ui</td>
+                   <td>example@gmail.com</td>
+                    <td>Complete</td>
+              </tr>
+             </tbody>  
+             <tbody>
+              <tr>
+                <td>Panda Gone</td>
+                 <td>22</td>
+                  <td>Fasion Designer</td>
+                   <td>example@gmail.com</td>
+                    <td>Complete</td>
+              </tr>
+             </tbody>  
+             <tbody>
+              <tr>
+                <td>Redius Coaching</td>
+                 <td>17</td>
+                  <td>Office Management</td>
+                   <td>example@gmail.com</td>
+                    <td style="background-color: rgb(254, 115, 115);">Incomplete</td>
+              </tr>
+             </tbody>  
+           </table>
+<script src="script.js"></script>
+</body>
+</html>
